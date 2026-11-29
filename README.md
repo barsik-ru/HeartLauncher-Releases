@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="build/icon.ico" width="96" height="96" alt="Heart Launcher Logo" />
+  <img src="icon.ico" width="96" height="96" alt="Heart Launcher Logo" />
 </p>
 
 <h1 align="center">Heart Minecraft Launcher</h1>
@@ -46,16 +46,16 @@
     <td align="center"><strong>Управление сборкой</strong></td>
   </tr>
   <tr>
-    <td><img src="screenshots/home.png" width="420" alt="Главная страница" /></td>
-    <td><img src="screenshots/modpack.png" width="420" alt="Модпак" /></td>
+    <td><img src="home.png" width="420" alt="Главная страница" /></td>
+    <td><img src="modpack.png" width="420" alt="Модпак" /></td>
   </tr>
   <tr>
     <td align="center"><strong>Гардероб скинов</strong></td>
     <td align="center"><strong>Настройки клиента</strong></td>
   </tr>
   <tr>
-    <td><img src="screenshots/profile.png" width="420" alt="Профиль" /></td>
-    <td><img src="screenshots/settings.png" width="420" alt="Настройки" /></td>
+    <td><img src="profile.png" width="420" alt="Профиль" /></td>
+    <td><img src="settings.png" width="420" alt="Настройки" /></td>
   </tr>
 </table>
 
